@@ -3,17 +3,9 @@ import Register from './components/Register';
 import './index.css';
 
 function App() {
-  const dataUser = "0";
-  
-  return (
-    <>
-      { dataUser !== null ? 
-      (<Register/>) 
-      : 
-      (<Login/>)
-      }
-    </>
-  )
+	const dataUser = false;
+
+	return <>{dataUser ? <Login /> : <Register />}</>;
 }
 
 export default App;
